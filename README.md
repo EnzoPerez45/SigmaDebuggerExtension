@@ -1,6 +1,6 @@
 # SigmaDebuggerExtension
 
-![screenshot](screenshot_1.png)
+![screenshot](Screenshot_1.png)
 
 Extensión del debugger de Pharo que agrega un panel de ayuda con IA y un botón
 **Fix** para analizar excepciones y proponer correcciones.
