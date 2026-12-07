@@ -30,7 +30,7 @@ Para activar esta opción hay que
 
 ## Arquitectura y flujo de trabajo
 
-![Arquitectura del flujo de trabajo de SigmaDebuggerExtension](SigmaDebuggerExtensionESP.png)
+![Arquitectura del flujo de trabajo de SigmaDebuggerExtension](SigmaDebuggerExtensionESP.jpg)
 
 El flujo combina el ciclo interactivo en el **Debugger de Pharo** con el **Sistema y Asistente de IA** en segundo plano, articulando dos niveles de trabajo:
 
